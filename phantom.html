@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phantom monitoring | SeatSense</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="index.html">SeatSense</a>
+  </header>
+
+  <div id="overlay" class="overlay" hidden></div>
+  <nav id="drawer" class="drawer" aria-label="Main menu">
+    <ul id="navLinks" class="nav-links"></ul>
+    <div id="authArea" class="drawer-bottom"></div>
+  </nav>
+
+  <main class="container">
+    <h1>Phantom monitoring</h1>
+    <p class="muted">Tables with weight but no movement. Longest first.</p>
+    <section class="card">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>No.</th><th>Table</th><th>Time in PHANTOM</th><th>Since</th></tr></thead>
+          <tbody id="phantomBody"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/phantom.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staff login | SeatSense</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="index.html">SeatSense</a>
+  </header>
+
+  <div id="overlay" class="overlay" hidden></div>
+  <nav id="drawer" class="drawer" aria-label="Main menu">
+    <ul id="navLinks" class="nav-links"></ul>
+    <div id="authArea" class="drawer-bottom"></div>
+  </nav>
+
+  <main class="container">
+    <h1>Library staff login</h1>
+    <form id="loginForm" class="card form narrow">
+      <label for="username">Username</label>
+      <input id="username" type="text" autocomplete="username" required>
+
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+
+      <p id="loginMsg" class="message" hidden></p>
+      <button id="loginBtn" type="submit" class="btn btn-primary full">Log in</button>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

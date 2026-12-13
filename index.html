@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | SeatSense</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="index.html">SeatSense</a>
+  </header>
+
+  <div id="overlay" class="overlay" hidden></div>
+  <nav id="drawer" class="drawer" aria-label="Main menu">
+    <ul id="navLinks" class="nav-links"></ul>
+    <div id="authArea" class="drawer-bottom"></div>
+  </nav>
+
+  <main class="container">
+    <section class="card hero">
+      <p class="label">Seats available now <span id="liveBadge" class="badge badge-poll">Connecting…</span></p>
+      <p id="freeCount" class="big-number">–</p>
+      <p id="seatSummary" class="muted">Loading…</p>
+      <p id="fullBanner" class="message error" hidden>The library is full right now.</p>
+    </section>
+
+    <section class="card">
+      <h2>Latest sensor reading</h2>
+      <div class="stats">
+        <div><span class="label">Table</span><b id="latestDevice">–</b></div>
+        <div><span class="label">Weight (FSR)</span><b id="latestFsr">–</b></div>
+        <div><span class="label">Motion (PIR)</span><b id="latestPir">–</b></div>
+        <div><span class="label">Mode</span><b id="latestMode">–</b></div>
+      </div>
+      <p class="muted">Last updated: <span id="lastUpdated">–</span></p>
+    </section>
+
+    <section class="card">
+      <h2>Recent readings</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Time</th><th>Table</th><th>FSR</th><th>PIR</th><th>Mode</th></tr></thead>
+          <tbody id="readingsBody"><tr><td colspan="5" class="empty">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

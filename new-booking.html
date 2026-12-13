@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New booking | SeatSense</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="index.html">SeatSense</a>
+  </header>
+
+  <div id="overlay" class="overlay" hidden></div>
+  <nav id="drawer" class="drawer" aria-label="Main menu">
+    <ul id="navLinks" class="nav-links"></ul>
+    <div id="authArea" class="drawer-bottom"></div>
+  </nav>
+
+  <main class="container">
+    <h1>New booking</h1>
+    <form id="bookingForm" class="card form">
+      <label for="room">Meeting room code</label>
+      <select id="room" required></select>
+
+      <label for="date">Date</label>
+      <input id="date" type="date" required>
+
+      <div id="availability" class="availability" hidden></div>
+
+      <div class="row">
+        <div><label for="start">Start time</label><select id="start" required></select></div>
+        <div><label for="end">End time</label><select id="end" required></select></div>
+      </div>
+
+      <label for="requesterNo">Matriculation / Staff number</label>
+      <input id="requesterNo" type="text" maxlength="30" required>
+
+      <label for="fullName">Full name</label>
+      <input id="fullName" type="text" maxlength="100" required>
+
+      <label for="pax">Number of people</label>
+      <input id="pax" type="number" min="1" required>
+
+      <label for="reason">Reason for booking</label>
+      <textarea id="reason" rows="3" maxlength="300" required></textarea>
+
+      <p id="formMsg" class="message" hidden></p>
+      <button id="submitBtn" type="submit" class="btn btn-primary full">Submit booking request</button>
+      <a href="bookings.html" class="btn btn-outline full">Back to bookings</a>
+    </form>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/new-booking.js"></script>
+</body>
+</html>
